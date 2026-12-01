@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101316">
+  <meta name="description" content="Осень в Пекине — две русские версии, доступные офлайн">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css?v=autumn1">
+  <title>Осень в Пекине · Читалка</title>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Chapters">
+      <div class="brand"><div class="brand-mark" aria-hidden="true">О</div><div><strong>Осень в Пекине</strong><span>Борис Виан</span></div></div>
+      <div class="translation-picker"><label for="translation-select">Перевод</label><select id="translation-select" aria-label="Выбрать перевод"></select></div>
+      <div class="sidebar-heading"><span>Содержание</span><button id="close-menu" class="icon-button mobile-only" aria-label="Закрыть главы">×</button></div>
+      <nav id="chapters" aria-label="Table of contents"></nav>
+      <div class="sidebar-bottom"><div class="progress-label"><span>Прогресс</span><strong id="overall-percent">0%</strong></div><div class="progress-track"><div id="overall-progress"></div></div><small>Сохранено на устройстве</small></div>
+    </aside>
+    <div id="scrim" class="scrim" hidden></div>
+    <div class="main-column">
+      <header class="topbar">
+        <button id="open-menu" class="icon-button mobile-only" aria-label="Открыть главы">☰</button>
+        <div class="topbar-title"><span class="eyebrow">ОСЕНЬ В ПЕКИНЕ · ДВА ПЕРЕВОДА</span><span id="top-chapter">Раздел 1</span></div>
+        <div class="topbar-actions"><button id="translation-button" class="text-button" aria-label="Сменить перевод">⇄ <span id="translation-label">Мария</span></button><button id="mode-button" class="text-button mode-button" aria-label="Сменить режим чтения">◐ <span id="mode-label">Тёмный</span></button><button id="settings-button" class="text-button" aria-haspopup="dialog" aria-controls="settings">Aa <span class="desktop-label">Вид</span></button><button id="install-button" class="text-button" hidden>Установить</button></div>
+      </header>
+      <div id="reader-scroll" class="reader-scroll">
+        <main id="reader" class="reader" tabindex="-1">
+          <div class="chapter-kicker" id="part-label"></div>
+          <h1 id="chapter-title"></h1>
+          <p id="chapter-subtitle" class="chapter-subtitle"></p>
+          <div class="ornament" aria-hidden="true"><span></span>✦<span></span></div>
+          <article id="chapter-body" aria-label="Текст книги"></article>
+          <div class="chapter-end"><span>КОНЕЦ РАЗДЕЛА</span><button id="next-chapter" class="next-button">Следующий раздел <span aria-hidden="true">→</span></button></div>
+        </main>
+      </div>
+      <footer class="bottombar"><button id="previous-button" aria-label="Предыдущий раздел">← <span>Назад</span></button><div class="chapter-progress"><span id="chapter-progress-label">0% раздела</span><div class="chapter-progress-track"><div id="chapter-progress-bar"></div></div></div><button id="footer-next" aria-label="Следующий раздел"><span>Далее</span> →</button></footer>
+    </div>
+  </div>
+  <dialog id="settings" class="settings"><form method="dialog"><div class="dialog-head"><h2>Настройки чтения</h2><button class="icon-button" aria-label="Закрыть настройки">×</button></div><div class="mode-choice" role="group" aria-label="Режим чтения"><button type="button" data-mode-choice="dark">Тёмный</button><button type="button" data-mode-choice="light">Светлый</button><button type="button" data-mode-choice="eink">E-ink</button></div><label for="font-size">Размер текста <output id="font-size-value">18px</output></label><input id="font-size" type="range" min="15" max="24" value="18"><label for="line-width">Ширина строки <output id="line-width-value">680px</output></label><input id="line-width" type="range" min="520" max="840" step="20" value="680"><p>Настройки и место чтения сохраняются на этом устройстве.</p></form></dialog>
+  <dialog id="footnote-dialog" class="settings footnote-dialog"><form method="dialog"><div class="dialog-head"><h2 id="footnote-title">Примечание</h2><button class="icon-button" aria-label="Закрыть примечание">×</button></div><p id="footnote-text"></p></form></dialog>
+  <script src="app.js?v=autumn2" defer></script>
+</body>
+</html>

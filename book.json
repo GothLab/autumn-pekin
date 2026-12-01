@@ -1,0 +1,722 @@
+{
+  "title": "Осень в Пекине",
+  "author": "Борис Виан",
+  "translations": [
+    {
+      "id": "anninskaya",
+      "translator": "Мария Аннинская",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "A",
+          "part": "Пролог",
+          "file": "chapters/anninskaya/01.html",
+          "paragraphs": 129
+        },
+        {
+          "number": 2,
+          "title": "B",
+          "part": "Пролог",
+          "file": "chapters/anninskaya/02.html",
+          "paragraphs": 158
+        },
+        {
+          "number": 3,
+          "title": "C",
+          "part": "Пролог",
+          "file": "chapters/anninskaya/03.html",
+          "paragraphs": 156
+        },
+        {
+          "number": 4,
+          "title": "D",
+          "part": "Пролог",
+          "file": "chapters/anninskaya/04.html",
+          "paragraphs": 230
+        },
+        {
+          "number": 5,
+          "title": "ПАССАЖ",
+          "part": "Пролог",
+          "file": "chapters/anninskaya/05.html",
+          "paragraphs": 6
+        },
+        {
+          "number": 6,
+          "title": "I",
+          "part": "ЧАСТЬ ПЕРВАЯ",
+          "file": "chapters/anninskaya/06.html",
+          "paragraphs": 134
+        },
+        {
+          "number": 7,
+          "title": "II ЗАСЕДАНИЕ",
+          "part": "ЧАСТЬ ПЕРВАЯ",
+          "file": "chapters/anninskaya/07.html",
+          "paragraphs": 49
+        },
+        {
+          "number": 8,
+          "title": "III",
+          "part": "ЧАСТЬ ПЕРВАЯ",
+          "file": "chapters/anninskaya/08.html",
+          "paragraphs": 62
+        },
+        {
+          "number": 9,
+          "title": "IV",
+          "part": "ЧАСТЬ ПЕРВАЯ",
+          "file": "chapters/anninskaya/09.html",
+          "paragraphs": 50
+        },
+        {
+          "number": 10,
+          "title": "V",
+          "part": "ЧАСТЬ ПЕРВАЯ",
+          "file": "chapters/anninskaya/10.html",
+          "paragraphs": 76
+        },
+        {
+          "number": 11,
+          "title": "VI",
+          "part": "ЧАСТЬ ПЕРВАЯ",
+          "file": "chapters/anninskaya/11.html",
+          "paragraphs": 52
+        },
+        {
+          "number": 12,
+          "title": "VII",
+          "part": "ЧАСТЬ ПЕРВАЯ",
+          "file": "chapters/anninskaya/12.html",
+          "paragraphs": 123
+        },
+        {
+          "number": 13,
+          "title": "VIII",
+          "part": "ЧАСТЬ ПЕРВАЯ",
+          "file": "chapters/anninskaya/13.html",
+          "paragraphs": 82
+        },
+        {
+          "number": 14,
+          "title": "IX",
+          "part": "ЧАСТЬ ПЕРВАЯ",
+          "file": "chapters/anninskaya/14.html",
+          "paragraphs": 67
+        },
+        {
+          "number": 15,
+          "title": "X",
+          "part": "ЧАСТЬ ПЕРВАЯ",
+          "file": "chapters/anninskaya/15.html",
+          "paragraphs": 94
+        },
+        {
+          "number": 16,
+          "title": "XI",
+          "part": "ЧАСТЬ ПЕРВАЯ",
+          "file": "chapters/anninskaya/16.html",
+          "paragraphs": 140
+        },
+        {
+          "number": 17,
+          "title": "ПАССАЖ",
+          "part": "ЧАСТЬ ПЕРВАЯ",
+          "file": "chapters/anninskaya/17.html",
+          "paragraphs": 1
+        },
+        {
+          "number": 18,
+          "title": "I",
+          "part": "ЧАСТЬ ВТОРАЯ",
+          "file": "chapters/anninskaya/18.html",
+          "paragraphs": 106
+        },
+        {
+          "number": 19,
+          "title": "II",
+          "part": "ЧАСТЬ ВТОРАЯ",
+          "file": "chapters/anninskaya/19.html",
+          "paragraphs": 9
+        },
+        {
+          "number": 20,
+          "title": "III ЗАСЕДАНИЕ",
+          "part": "ЧАСТЬ ВТОРАЯ",
+          "file": "chapters/anninskaya/20.html",
+          "paragraphs": 41
+        },
+        {
+          "number": 21,
+          "title": "IV",
+          "part": "ЧАСТЬ ВТОРАЯ",
+          "file": "chapters/anninskaya/21.html",
+          "paragraphs": 121
+        },
+        {
+          "number": 22,
+          "title": "V",
+          "part": "ЧАСТЬ ВТОРАЯ",
+          "file": "chapters/anninskaya/22.html",
+          "paragraphs": 77
+        },
+        {
+          "number": 23,
+          "title": "VI",
+          "part": "ЧАСТЬ ВТОРАЯ",
+          "file": "chapters/anninskaya/23.html",
+          "paragraphs": 150
+        },
+        {
+          "number": 24,
+          "title": "VII",
+          "part": "ЧАСТЬ ВТОРАЯ",
+          "file": "chapters/anninskaya/24.html",
+          "paragraphs": 147
+        },
+        {
+          "number": 25,
+          "title": "VIII",
+          "part": "ЧАСТЬ ВТОРАЯ",
+          "file": "chapters/anninskaya/25.html",
+          "paragraphs": 84
+        },
+        {
+          "number": 26,
+          "title": "IX",
+          "part": "ЧАСТЬ ВТОРАЯ",
+          "file": "chapters/anninskaya/26.html",
+          "paragraphs": 89
+        },
+        {
+          "number": 27,
+          "title": "X",
+          "part": "ЧАСТЬ ВТОРАЯ",
+          "file": "chapters/anninskaya/27.html",
+          "paragraphs": 79
+        },
+        {
+          "number": 28,
+          "title": "XI",
+          "part": "ЧАСТЬ ВТОРАЯ",
+          "file": "chapters/anninskaya/28.html",
+          "paragraphs": 23
+        },
+        {
+          "number": 29,
+          "title": "XII",
+          "part": "ЧАСТЬ ВТОРАЯ",
+          "file": "chapters/anninskaya/29.html",
+          "paragraphs": 95
+        },
+        {
+          "number": 30,
+          "title": "XIII",
+          "part": "ЧАСТЬ ВТОРАЯ",
+          "file": "chapters/anninskaya/30.html",
+          "paragraphs": 43
+        },
+        {
+          "number": 31,
+          "title": "XIV",
+          "part": "ЧАСТЬ ВТОРАЯ",
+          "file": "chapters/anninskaya/31.html",
+          "paragraphs": 19
+        },
+        {
+          "number": 32,
+          "title": "XV",
+          "part": "ЧАСТЬ ВТОРАЯ",
+          "file": "chapters/anninskaya/32.html",
+          "paragraphs": 63
+        },
+        {
+          "number": 33,
+          "title": "ПАССАЖ",
+          "part": "ЧАСТЬ ВТОРАЯ",
+          "file": "chapters/anninskaya/33.html",
+          "paragraphs": 1
+        },
+        {
+          "number": 34,
+          "title": "I",
+          "part": "ЧАСТЬ ТРЕТЬЯ",
+          "file": "chapters/anninskaya/34.html",
+          "paragraphs": 71
+        },
+        {
+          "number": 35,
+          "title": "II",
+          "part": "ЧАСТЬ ТРЕТЬЯ",
+          "file": "chapters/anninskaya/35.html",
+          "paragraphs": 117
+        },
+        {
+          "number": 36,
+          "title": "III",
+          "part": "ЧАСТЬ ТРЕТЬЯ",
+          "file": "chapters/anninskaya/36.html",
+          "paragraphs": 54
+        },
+        {
+          "number": 37,
+          "title": "IV",
+          "part": "ЧАСТЬ ТРЕТЬЯ",
+          "file": "chapters/anninskaya/37.html",
+          "paragraphs": 29
+        },
+        {
+          "number": 38,
+          "title": "V",
+          "part": "ЧАСТЬ ТРЕТЬЯ",
+          "file": "chapters/anninskaya/38.html",
+          "paragraphs": 4
+        },
+        {
+          "number": 39,
+          "title": "VI",
+          "part": "ЧАСТЬ ТРЕТЬЯ",
+          "file": "chapters/anninskaya/39.html",
+          "paragraphs": 17
+        },
+        {
+          "number": 40,
+          "title": "VII",
+          "part": "ЧАСТЬ ТРЕТЬЯ",
+          "file": "chapters/anninskaya/40.html",
+          "paragraphs": 47
+        },
+        {
+          "number": 41,
+          "title": "VIII",
+          "part": "ЧАСТЬ ТРЕТЬЯ",
+          "file": "chapters/anninskaya/41.html",
+          "paragraphs": 54
+        },
+        {
+          "number": 42,
+          "title": "IX",
+          "part": "ЧАСТЬ ТРЕТЬЯ",
+          "file": "chapters/anninskaya/42.html",
+          "paragraphs": 171
+        },
+        {
+          "number": 43,
+          "title": "X",
+          "part": "ЧАСТЬ ТРЕТЬЯ",
+          "file": "chapters/anninskaya/43.html",
+          "paragraphs": 85
+        },
+        {
+          "number": 44,
+          "title": "XI",
+          "part": "ЧАСТЬ ТРЕТЬЯ",
+          "file": "chapters/anninskaya/44.html",
+          "paragraphs": 24
+        },
+        {
+          "number": 45,
+          "title": "XII",
+          "part": "ЧАСТЬ ТРЕТЬЯ",
+          "file": "chapters/anninskaya/45.html",
+          "paragraphs": 38
+        },
+        {
+          "number": 46,
+          "title": "ПАССАЖ",
+          "part": "ЧАСТЬ ТРЕТЬЯ",
+          "file": "chapters/anninskaya/46.html",
+          "paragraphs": 1
+        }
+      ],
+      "footnotes": {
+        "n_1": "Доктор Ботин д'Охмуран  — намек на дипломата и китаеведа Сулье де Мурана (1878—1955), познакомившего французов с тонкостями акупунктуры. (Soulier по-французски означает «ботинок»).",
+        "n_2": "Национальный погрузочно-десантный тракт  — намек на высадку в Нормандии союзнических войск в июне 1944 г.",
+        "n_3": "В силу самого факта, по одной этой причине  (лат.).",
+        "n_4": "Измерения  — мера длины, изобретенная Б. Вианом.",
+        "n_5": "Колючее растение, распространенное в пустыне; основная пища верблюдов.  (Прим. перев.)",
+        "n_6": "Морис Лапорт  — основатель Коммунистического союза французской молодежи.",
+        "n_7": "Жак Лемаршан  (1903—1974) — был в действительности театральным критиком, а в 1946 г. — секретарем литературной премии «Плеяды»; одним из первых оценил литературное дарование молодого Б. Виана.",
+        "n_8": "Доктор Кабанес  — Огюст Кабанес (1862—1928) существовал в реальности: врач, историк, автор популярных книг о болезнях прославленных людей.",
+        "n_9": "Сакнуссем  — Арн Сакнуссем, имя, с некоторыми изменениями заимствованное у Жюля Верна; это персонаж и других произведений Б. Виана.",
+        "n_10": "Аббат Грыжан  — намек на литературного соперника Б. Виана, библейского поэта Жана Грожана.",
+        "n_11": "Лои Фуллер  (1862—1928) — известная по всей Европе балерина американского мюзик-холла, в конце прошлого века покорившая Париж танцем с покрывалами; ее изображал Тулуз-Лотрек.",
+        "n_12": "Президент Советчиков  — пародируется президент Совета, т.е. глава правительства.",
+        "n_13": "Школа —  школой во Франции называется любое учебное заведение кроме Университета.",
+        "n_14": "Жуйживьом —  в оригинале  Манжманш  («откуси-рукав»), персонаж, перекочевавший в «Осень» из «Пены дней», где сыграл не слишком привлекательную роль, за что удостоился от переводчицы имени  д'Эрьмо.",
+        "n_15": "Альфредо Жабес —  персонаж назван именем друга Б. Виана по «Эколь Сантраль», члена созданного Вианом в Виль-д'Авре клуба авиамоделирования.",
+        "n_16": "Жозеф-Мари Жаккар  (1752—1834) — изобретатель машины для изготовления узорных тканей; намек на стилистику французского католического поэта Поля Клоделя (1868—1955).",
+        "n_17": "Килала и Шаплон  — слегка измененные реальные имена; Шапелон — инженер, специалист в области паровых локомотивов, в свое время закончивший «Эколь Сантраль»; Килала — предшественник Шапелона в той же отрасли.",
+        "n_18": "После смерти одной из своих любимых пациенток... —  События, о которых вспоминает Жуйживьом, произошли в «Пене дней».",
+        "n_19": "Пусть земля будет тебе легкой  (дословно, лат.).",
+        "n_20": "Познай самого себя  (греч.).",
+        "n_21": "Ата —  в греческой мифологии дочь Зевса, олицетворяющая заблуждения, помутнение рассудка; здесь — сокращение от Атанагора (сказывается классическое образование автора).",
+        "n_22": "Именно железная дисциплина создавала индуктированный ток, который, проходя через соленоиды, освещал лагерь.  (Прим. автора.)",
+        "n_23": "Отец Фуко —  Шарль Фуко (1858—1916), французский офицер, аристократ и повеса, ставший впоследствии исследователем Африки и миссионером в Сахаре.",
+        "n_24": "Изидор Изу  (Жан Изидор Голдстейн, р. 1925) — французский поэт румынского происхождения, основоположник «лет-тризма», литературного направления, возникшего в 40-е годы; один из участников бурной жизни Сен-Жермен-де-Пре.",
+        "n_25": "Жозеф Баррицоне —  реальный герой виановского детства; подробней о нем см. в статье о жизни и эпохе Б. Виана.",
+        "n_26": "Урсус де Жан-Полено  — сатирический намек на Жана Полана (1884—1968), французского писателя и критика, выступавшего против присуждения «Пене дней» премии «Плеяды».",
+        "n_27": "Жюль Гуффе  (1807—1877) — известный французский кулинар, автор популярной поваренной книги, упоминающейся в романе «Пена дней».",
+        "n_28": "Жак Лустало —  он же Майор, традиционный персонаж Б. Виана; о нем см. статью о жизни и эпохе Б. Виана.",
+        "n_29": "Николя —  повар из «Пены дней».",
+        "n_30": "Потому что Хлоя умерла... —  Имеются в виду события, описанные в «Пене дней».",
+        "n_31": "...старший мастер по имени Арлан. —  Намек на Марселя Арлана (1899—1989) — французского писателя и критика, отказавшегося присуждать «Пене дней» литературную премию.",
+        "n_32": "«Show те the way to go home» —  «Укажи мне путь домой», американская народная песня наподобие русской «Шумел камыш».",
+        "n_33": "Вернон Дюк  (Владимир Дукельский, 1903—1969) — русско-американский композитор, автор опер, симфоний, балетов (в том числе для труппы Дягилева), которые подписывал собственным именем; кроме того автор американских популярных песен и музыки к фильмам, подписанных псевдонимом; «Taking' a chance for love» — «Попытай счастья в любви» — одна из его песен.",
+        "n_34": "«Песни Мальдорора»  — произведение французского поэта-прозаика графа де Лотреамона (Изидора-Люсьена Дюкасса, 1846—1870), которого сюрреалисты считали своим предтечей.",
+        "n_35": "Комическое сочетание латинского выражения  «tanquат adeo»  (так же и впредь) с латинской надписью на гербе Парижа:  «fluctuat пес mergitur»  (зыблема, но не потопима).",
+        "n_36": "«Et cum spiritu tuo»  (и с духом твоим) — ответ во время католической литургии на слова священника:  «Dominus vobiscum»  (да будет Господь со всеми вами).",
+        "n_37": "Куан-тро-пик-рака.  — Намек на роман Генри Миллера «Тропик Рака»; подробней см. в статье о жизни и эпохе Б. Виана.",
+        "n_38": "Леверье  — переделанное имя Урбена Ле Веррье (1811—1877), вычислившего орбиту Нептуна.",
+        "n_39": "Виктор Эммануил III  (1869—1947) — последний король Италии (1900—1946).",
+        "n_40": "Вильгельм II  (1859—1941) — прусский король, император Германии (1888—1918), развязавший первую мировую войну; в начале века проводил политику сближения с Францией и Италией.",
+        "n_41": "Бернхард Бюлов  (1849—1929) — немецкий политик, рейхсканцлер (1900-1909).",
+        "n_42": "Габриэле Д'Аннунцио  (1863—1938) — итальянский писатель, поэт, драматург, страстный националист, сторонник фашизма.",
+        "n_43": "Тише едешь, дальше будешь  (итал.;  доел.: кто едет тихо, едет благополучно).",
+        "n_44": "Доcл.: Кто едет благополучно, едет далеко. Кто едет быстро, едет к смерти. Да здравствует свобода!  (итал.)",
+        "n_45": "Святой Симеон Столпник  (390—459) — христианский отшельник, проведший на столпе 26 лет.",
+        "n_46": "Лазарь Карно  (1753—1823) — французский военный инженер, математик и член Конвента, выступавший против единовластия Наполеона, но принявший от него портфель министра внутренних дел во время Ста дней; Виан несколько изменил французскую орфографию его имени.",
+        "n_47": "«Magni nominis umbra»  (великого имени тень) — цитата из эпической поэмы «Фарсалия» римского поэта Марка Аннея Лукана (39—65).",
+        "n_48": "«Jam proximus ardet Ucalegon»  (рядом уж пылает Укалегон) — цитата из «Энеиды» Вергилия.",
+        "n_49": "Зитон —  европейское название пива, которое древние варили из ячменя.",
+        "n_50": "Долина Царей —  долина в Египте на территории древних фив, где находятся гробницы фараонов.",
+        "n_51": "Эвдисты —  члены религиозной общины Иисуса и Марии, основанной французским святым Жаном Эвдом (1601—1680); община наставляла на путь праведный падших женщин.",
+        "n_52": "«Black, Brown and Beige»  (черный, коричневый, бежевый) — 45-минутная сюита Дюка (Эдуарда) Эллингтона (1899—1974), известного американского композитора-джазиста.",
+        "n_53": "Бог из машины  (лат.)  — говорится обычно о случайном лице, приводящем события к счастливому концу. В финале античных пьес с помощью специальных механизмов на сцене появлялся бог, доводивший сюжет до развязки.",
+        "n_54": "«Любить умную женщину по вкусу только педерасту».  — Неполная и чуть-чуть неточная цитата из «Дневника» Бодлера: «Женщин мы любим постольку, поскольку они на нас не похожи. Любить умных женщин по вкусу только педерасту. Таким образом скотство исключает педерастию» ."
+      }
+    },
+    {
+      "id": "razlogova",
+      "translator": "Елена Разлогова",
+      "chapters": [
+        {
+          "number": 1,
+          "title": "А",
+          "part": "Пролог",
+          "file": "chapters/razlogova/01.html",
+          "paragraphs": 131
+        },
+        {
+          "number": 2,
+          "title": "Б",
+          "part": "Пролог",
+          "file": "chapters/razlogova/02.html",
+          "paragraphs": 166
+        },
+        {
+          "number": 3,
+          "title": "В",
+          "part": "Пролог",
+          "file": "chapters/razlogova/03.html",
+          "paragraphs": 160
+        },
+        {
+          "number": 4,
+          "title": "Г",
+          "part": "Пролог",
+          "file": "chapters/razlogova/04.html",
+          "paragraphs": 239
+        },
+        {
+          "number": 5,
+          "title": "Пассаж",
+          "part": "Пролог",
+          "file": "chapters/razlogova/05.html",
+          "paragraphs": 5
+        },
+        {
+          "number": 6,
+          "title": "I",
+          "part": "Часть первая",
+          "file": "chapters/razlogova/06.html",
+          "paragraphs": 139
+        },
+        {
+          "number": 7,
+          "title": "II ЗАСЕДАНИЕ",
+          "part": "Часть первая",
+          "file": "chapters/razlogova/07.html",
+          "paragraphs": 49
+        },
+        {
+          "number": 8,
+          "title": "III",
+          "part": "Часть первая",
+          "file": "chapters/razlogova/08.html",
+          "paragraphs": 65
+        },
+        {
+          "number": 9,
+          "title": "IV",
+          "part": "Часть первая",
+          "file": "chapters/razlogova/09.html",
+          "paragraphs": 48
+        },
+        {
+          "number": 10,
+          "title": "V",
+          "part": "Часть первая",
+          "file": "chapters/razlogova/10.html",
+          "paragraphs": 79
+        },
+        {
+          "number": 11,
+          "title": "VI",
+          "part": "Часть первая",
+          "file": "chapters/razlogova/11.html",
+          "paragraphs": 54
+        },
+        {
+          "number": 12,
+          "title": "VII",
+          "part": "Часть первая",
+          "file": "chapters/razlogova/12.html",
+          "paragraphs": 125
+        },
+        {
+          "number": 13,
+          "title": "VIII",
+          "part": "Часть первая",
+          "file": "chapters/razlogova/13.html",
+          "paragraphs": 77
+        },
+        {
+          "number": 14,
+          "title": "IX",
+          "part": "Часть первая",
+          "file": "chapters/razlogova/14.html",
+          "paragraphs": 71
+        },
+        {
+          "number": 15,
+          "title": "X",
+          "part": "Часть первая",
+          "file": "chapters/razlogova/15.html",
+          "paragraphs": 95
+        },
+        {
+          "number": 16,
+          "title": "XI",
+          "part": "Часть первая",
+          "file": "chapters/razlogova/16.html",
+          "paragraphs": 147
+        },
+        {
+          "number": 17,
+          "title": "Пассаж",
+          "part": "Часть первая",
+          "file": "chapters/razlogova/17.html",
+          "paragraphs": 1
+        },
+        {
+          "number": 18,
+          "title": "I",
+          "part": "Часть вторая",
+          "file": "chapters/razlogova/18.html",
+          "paragraphs": 107
+        },
+        {
+          "number": 19,
+          "title": "II",
+          "part": "Часть вторая",
+          "file": "chapters/razlogova/19.html",
+          "paragraphs": 8
+        },
+        {
+          "number": 20,
+          "title": "III ЗАСЕДАНИЕ",
+          "part": "Часть вторая",
+          "file": "chapters/razlogova/20.html",
+          "paragraphs": 40
+        },
+        {
+          "number": 21,
+          "title": "IV",
+          "part": "Часть вторая",
+          "file": "chapters/razlogova/21.html",
+          "paragraphs": 126
+        },
+        {
+          "number": 22,
+          "title": "V",
+          "part": "Часть вторая",
+          "file": "chapters/razlogova/22.html",
+          "paragraphs": 78
+        },
+        {
+          "number": 23,
+          "title": "VI",
+          "part": "Часть вторая",
+          "file": "chapters/razlogova/23.html",
+          "paragraphs": 163
+        },
+        {
+          "number": 24,
+          "title": "VII",
+          "part": "Часть вторая",
+          "file": "chapters/razlogova/24.html",
+          "paragraphs": 150
+        },
+        {
+          "number": 25,
+          "title": "VIII",
+          "part": "Часть вторая",
+          "file": "chapters/razlogova/25.html",
+          "paragraphs": 84
+        },
+        {
+          "number": 26,
+          "title": "IX",
+          "part": "Часть вторая",
+          "file": "chapters/razlogova/26.html",
+          "paragraphs": 90
+        },
+        {
+          "number": 27,
+          "title": "X",
+          "part": "Часть вторая",
+          "file": "chapters/razlogova/27.html",
+          "paragraphs": 81
+        },
+        {
+          "number": 28,
+          "title": "XI",
+          "part": "Часть вторая",
+          "file": "chapters/razlogova/28.html",
+          "paragraphs": 24
+        },
+        {
+          "number": 29,
+          "title": "XII",
+          "part": "Часть вторая",
+          "file": "chapters/razlogova/29.html",
+          "paragraphs": 103
+        },
+        {
+          "number": 30,
+          "title": "XIII",
+          "part": "Часть вторая",
+          "file": "chapters/razlogova/30.html",
+          "paragraphs": 43
+        },
+        {
+          "number": 31,
+          "title": "XIV",
+          "part": "Часть вторая",
+          "file": "chapters/razlogova/31.html",
+          "paragraphs": 20
+        },
+        {
+          "number": 32,
+          "title": "XV",
+          "part": "Часть вторая",
+          "file": "chapters/razlogova/32.html",
+          "paragraphs": 64
+        },
+        {
+          "number": 33,
+          "title": "Пассаж",
+          "part": "Часть вторая",
+          "file": "chapters/razlogova/33.html",
+          "paragraphs": 1
+        },
+        {
+          "number": 34,
+          "title": "I",
+          "part": "Часть третья",
+          "file": "chapters/razlogova/34.html",
+          "paragraphs": 76
+        },
+        {
+          "number": 35,
+          "title": "II",
+          "part": "Часть третья",
+          "file": "chapters/razlogova/35.html",
+          "paragraphs": 125
+        },
+        {
+          "number": 36,
+          "title": "III",
+          "part": "Часть третья",
+          "file": "chapters/razlogova/36.html",
+          "paragraphs": 55
+        },
+        {
+          "number": 37,
+          "title": "IV",
+          "part": "Часть третья",
+          "file": "chapters/razlogova/37.html",
+          "paragraphs": 30
+        },
+        {
+          "number": 38,
+          "title": "V",
+          "part": "Часть третья",
+          "file": "chapters/razlogova/38.html",
+          "paragraphs": 4
+        },
+        {
+          "number": 39,
+          "title": "VI",
+          "part": "Часть третья",
+          "file": "chapters/razlogova/39.html",
+          "paragraphs": 17
+        },
+        {
+          "number": 40,
+          "title": "VII",
+          "part": "Часть третья",
+          "file": "chapters/razlogova/40.html",
+          "paragraphs": 43
+        },
+        {
+          "number": 41,
+          "title": "VIII",
+          "part": "Часть третья",
+          "file": "chapters/razlogova/41.html",
+          "paragraphs": 58
+        },
+        {
+          "number": 42,
+          "title": "IX",
+          "part": "Часть третья",
+          "file": "chapters/razlogova/42.html",
+          "paragraphs": 182
+        },
+        {
+          "number": 43,
+          "title": "X",
+          "part": "Часть третья",
+          "file": "chapters/razlogova/43.html",
+          "paragraphs": 82
+        },
+        {
+          "number": 44,
+          "title": "XI",
+          "part": "Часть третья",
+          "file": "chapters/razlogova/44.html",
+          "paragraphs": 24
+        },
+        {
+          "number": 45,
+          "title": "XII",
+          "part": "Часть третья",
+          "file": "chapters/razlogova/45.html",
+          "paragraphs": 43
+        },
+        {
+          "number": 46,
+          "title": "Пассаж",
+          "part": "Часть третья",
+          "file": "chapters/razlogova/46.html",
+          "paragraphs": 1
+        }
+      ],
+      "footnotes": {
+        "n_1": "Так же и впредь зыблема, но не потопима  (лат.).",
+        "n_2": "И с духом твоим  (лат.)."
+      }
+    }
+  ]
+}
